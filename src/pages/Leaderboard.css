@@ -1,0 +1,156 @@
+.top-three {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-bottom: 2rem;
+    padding-top: 1rem;
+}
+
+.podium {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.podium.first {
+    z-index: 2;
+    margin: 0 -10px;
+    padding-bottom: 20px;
+}
+
+.podium.second {
+    z-index: 1;
+}
+
+.podium.third {
+    z-index: 1;
+}
+
+.crown {
+    position: absolute;
+    top: -30px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.podium-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    box-shadow: var(--shadow-md);
+    border: 3px solid white;
+    margin-bottom: -10px;
+    z-index: 2;
+}
+
+.podium.first .podium-avatar {
+    width: 80px;
+    height: 80px;
+    font-size: 2rem;
+    border-color: #FFD700;
+}
+
+.podium.second .podium-avatar {
+    border-color: #C0C0C0;
+}
+
+.podium.third .podium-avatar {
+    border-color: #CD7F32;
+}
+
+.podium-rank {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+    z-index: 3;
+    margin-top: -12px;
+}
+
+.podium.first .podium-rank {
+    background: #FFD700;
+    width: 30px;
+    height: 30px;
+}
+
+.podium.second .podium-rank {
+    background: #C0C0C0;
+}
+
+.podium.third .podium-rank {
+    background: #CD7F32;
+}
+
+.podium-name {
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 0.1rem;
+}
+
+.podium-score {
+    font-size: 0.8rem;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.leaderboard-list {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: 0.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.leaderboard-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.leaderboard-item:last-child {
+    border-bottom: none;
+}
+
+.rank {
+    width: 30px;
+    font-weight: 700;
+    color: var(--text-light);
+}
+
+.miner-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--background);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem;
+}
+
+.miner-info {
+    flex: 1;
+}
+
+.miner-name {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.miner-score {
+    font-weight: 700;
+    color: var(--primary);
+}
